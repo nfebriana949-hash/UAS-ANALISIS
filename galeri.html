@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galeri - Diskominfo Maluku</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+}
+
+header{
+    background:#005baa;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    font-size:40px;
+}
+
+header h2{
+    font-size:25px;
+}
+
+nav{
+    background:#003366;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.hero{
+    background:#005baa;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1{
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+.container{
+    width:80%;
+    max-width:1200px;
+    margin:40px auto;
+}
+
+.container h2{
+    text-align:center;
+    color:#005baa;
+    margin-bottom:30px;
+}
+
+.galeri{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.foto{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.foto:hover{
+    transform:scale(1.03);
+}
+
+.foto img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.keterangan{
+    padding:15px;
+    text-align:center;
+    font-weight:bold;
+    color:#005baa;
+}
+
+footer{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>DINAS KOMUNIKASI DAN INFORMATIKA</h1>
+    <h2>PROVINSI MALUKU</h2>
+</header>
+
+<nav>
+    <a href="branda.html">Beranda</a>
+    <a href="profil.html">Profil</a>
+    <a href="kepala dinas.html">Kepala Dinas</a>
+    <a href="layanan.html">Layanan</a>
+    <a href="sistem.html">Sistem Informasi</a>
+    <a href="galeri.html">Galeri</a>
+</nav>
+
+<section class="hero">
+    <h1>Galeri Kegiatan</h1>
+    <p>Dokumentasi Observasi kegiatan Dinas Komunikasi dan Informatika Provinsi Maluku</p>
+</section>
+
+<div class="container">
+
+    <h2>Dokumentasi Kegiatan</h2>
+
+    <div class="galeri">
+
+        <div class="foto">
+            <img src="wawancara3.jpg" alt="Kegiatan 1">
+            <div class="keterangan">
+                Observasi kominfo
+            </div>
+        </div>
+
+        <div class="foto">
+            <img src="foto bersama2.jpg" alt="Kegiatan 2">
+            <div class="keterangan">
+               Observasi kominfo
+            </div>
+        </div>
+
+        <div class="foto">
+            <img src="wawancara.jpg" alt="Kegiatan 3">
+            <div class="keterangan">
+                Observasi kominfo
+                
+            </div>
+        </div>
+
+        <div class="foto">
+            <img src="foto bersama.jpg" alt="Kegiatan 4">
+            <div class="keterangan">
+                Observasi kominfo
+            </div>
+        </div>
+
+        <div class="foto">
+            <img src="data.jpg" alt="Kegiatan 5">
+            <div class="keterangan">
+                Observasi kominfo
+            </div>
+        </div>
+
+        <div class="foto">
+            <img src="wawancara2.jpg" alt="Kegiatan 6">
+            <div class="keterangan">
+                Observasi kominfo
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Dinas Komunikasi dan Informatika Provinsi Maluku</p>
+</footer>
+
+</body>
+</html>
